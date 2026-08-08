@@ -1,0 +1,6 @@
+AUDIO_URL = 'https://download.samplelib.com/mp3/sample-3s.mp3'
+AUDIO_FILENAME = 'test_files/test_audio.mp3'
+IMAGE_URL = 'https://download.samplelib.com/jpeg/sample-clouds-400x300.jpg'
+IMAGE_FILENAME = 'test_files/test_image.jpeg'
+VIDEO_URL = 'https://download.samplelib.com/mp4/sample-5s.mp4'
+VIDEO_FILENAME = 'test_files/test_video.mp4'

@@ -10,14 +10,14 @@ Here you have some examples:
 
 1. Download an audio by giving the wrong file extension:
 ```
-from file_downloader_easy import Downloader
+from file_downloader_easy import FileDownloader
 
 # Create the context so its freed when done
-async with Downloader(
+async with FileDownloader(
     do_follow_redirects = True
-) as downloader:
+) as file_downloader:
     # Download the audio file
-    audio_downloaded = await downloader.download_file(
+    audio_downloaded = await file_downloader.download_file(
         url = 'https://download.samplelib.com/mp3/sample-3s.mp3',
         # Wrong file extension
         output_filename = 'test_files/test_audio.wav'
@@ -28,15 +28,15 @@ async with Downloader(
 
 2. Handle the content of a file that is streamed:
 ```
-from file_downloader_easy import Downloader
+from file_downloader_easy import FileDownloader
 
 # Create the context so its freed when done
-async with Downloader(
+async with FileDownloader(
     do_follow_redirects = True
-) as downloader:
+) as file_downloader:
     # Open file to write
     with open(VIDEO_FILENAME, 'wb') as f:
-        async for chunk in downloader.stream_file('https://download.samplelib.com/mp4/sample-5s.mp4'):
+        async for chunk in file_downloader.stream_file('https://download.samplelib.com/mp4/sample-5s.mp4'):
             # Do whatever you need
             f.write(chunk)
 ```

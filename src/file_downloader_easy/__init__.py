@@ -12,14 +12,14 @@ import string
 import warnings
 
 
-class Downloader:
+class FileDownloader:
     """
-    Class capable of downloading different type of
+    Class to download different types of
     resources from the internet.
 
     You can use it within a context like this:
     ```
-    async with Downloader() as downloader:
+    async with FileDownloader() as file_downloader:
     ```
     """
 

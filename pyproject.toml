@@ -1,6 +1,6 @@
 [project]
 name = "file-downloader-easy"
-version = "0.0.1"
+version = "0.0.2"
 description = "File downloader, but made easy"
 authors = [
     {name = "danialcala94",email = "danielalcalavalera@gmail.com"}

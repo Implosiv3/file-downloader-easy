@@ -7,20 +7,20 @@ import pytest
 @pytest.mark.mandatory
 @pytest.mark.asyncio
 async def test_download_files():
-    from file_downloader_easy import Downloader
+    from file_downloader_easy import FileDownloader
 
-    async with Downloader(
+    async with FileDownloader(
         do_follow_redirects = True
-    ) as downloader:
+    ) as file_downloader:
         # Audio file
-        audio_downloaded = await downloader.download_file(
+        audio_downloaded = await file_downloader.download_file(
             url = AUDIO_URL,
             output_filename = AUDIO_FILENAME
         )
         assert audio_downloaded.filename == AUDIO_FILENAME
 
         # Wrong extension that will be replaced when downloaded
-        audio_downloaded = await downloader.download_file(
+        audio_downloaded = await file_downloader.download_file(
             url = AUDIO_URL,
             output_filename = 'test_files/test_audio.wav'
         )
@@ -28,14 +28,14 @@ async def test_download_files():
         
 
         # Image file
-        image_downloaded = await downloader.download_file(
+        image_downloaded = await file_downloader.download_file(
             url = IMAGE_URL,
             output_filename = IMAGE_FILENAME
         )
         assert image_downloaded.filename == IMAGE_FILENAME
 
         # Wrong extension that will be replaced when downloaded
-        image_downloaded = await downloader.download_file(
+        image_downloaded = await file_downloader.download_file(
             url = IMAGE_URL,
             output_filename = 'test_files/test_image.bmp'
         )
@@ -43,14 +43,14 @@ async def test_download_files():
 
 
         # Video file
-        video_downloaded = await downloader.download_file(
+        video_downloaded = await file_downloader.download_file(
             url = VIDEO_URL,
             output_filename = VIDEO_FILENAME
         )
         assert video_downloaded.filename == VIDEO_FILENAME
 
         # Wrong extension that will be replaced when downloaded
-        video_downloaded = await downloader.download_file(
+        video_downloaded = await file_downloader.download_file(
             url = VIDEO_URL,
             output_filename = 'test_files/test_video.mov'
         )
@@ -60,18 +60,18 @@ async def test_download_files():
 @pytest.mark.mandatory
 @pytest.mark.asyncio
 async def test_stream_file():
-    from file_downloader_easy import Downloader
+    from file_downloader_easy import FileDownloader
     
     VIDEO_URL = 'https://download.samplelib.com/mp4/sample-5s.mp4'
     VIDEO_FILENAME = 'test_files/test_chunk_video.mp4'
 
     chunks = []
 
-    async with Downloader(
+    async with FileDownloader(
         do_follow_redirects = True
-    ) as downloader:
+    ) as file_downloader:
         with open(VIDEO_FILENAME, 'wb') as f:
-            async for chunk in downloader.stream_file(VIDEO_URL):
+            async for chunk in file_downloader.stream_file(VIDEO_URL):
                 f.write(chunk)
                 chunks.append(chunk)
 

@@ -1,4 +1,4 @@
-from httpx_easy.client import HttpClient
+from httpx_easy.client import AsyncHttpClient
 from httpx_easy.utils import download_file
 from pathlib import Path
 
@@ -19,7 +19,7 @@ async def stream_file(
     ]
     ```
     """
-    async with HttpClient(do_follow_redirects = True) as client:
+    async with AsyncHttpClient(do_follow_redirects = True) as client:
         async with await client.get.stream(
             url = url
         ) as response:

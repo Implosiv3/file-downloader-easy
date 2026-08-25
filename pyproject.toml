@@ -1,6 +1,6 @@
 [project]
 name = "file-downloader-easy"
-version = "0.0.2"
+version = "0.0.3"
 description = "File downloader, but made easy"
 authors = [
     {name = "danialcala94",email = "danielalcalavalera@gmail.com"}
@@ -14,7 +14,7 @@ Issues = "https://github.com/Implosiv3/file-downloader-easy/issues"
 
 [tool.poetry.dependencies]
 # Mandatory
-httpx_easy = { version = ">=0.0.1,<1.0.0", optional = false }
+httpx_easy = { version = ">=0.1.0,<1.0.0", optional = false }
 file_easy = { version = ">=0.0.1,<1.0.0", optional = false }
 # Optional
 

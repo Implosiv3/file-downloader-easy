@@ -167,20 +167,20 @@ zstd = ["zstandard (>=0.18.0)"]
 
 [[package]]
 name = "httpx-easy"
-version = "0.0.1"
+version = "0.1.0"
 description = "Httpx, but made easy"
 optional = false
 python-versions = "<3.14,>=3.8"
 groups = ["main"]
 files = [
-    {file = "httpx_easy-0.0.1-py3-none-any.whl", hash = "sha256:243638709a122742f8b3d445be5b2b1eaf08e3984bb5a9e77b11beb5aeaf39af"},
-    {file = "httpx_easy-0.0.1.tar.gz", hash = "sha256:cf704b58cd4b352c9ae07363be434f8b5407e88511b43452aa95d665bf0a4fea"},
+    {file = "httpx_easy-0.1.0-py3-none-any.whl", hash = "sha256:6993db4097fc8d5ce504d218c06e0b0629db26ed1d237d63b81e6e5db866d81f"},
+    {file = "httpx_easy-0.1.0.tar.gz", hash = "sha256:919687c51ca05a77e0205aae2c4c80f2224ddd9762590b00c09b8e0796da3c6a"},
 ]
 
 [package.dependencies]
 aiofiles = ">=24.1.0,<9999.9.9"
 httpx = ">=0.28.1,<9999.9.9"
-pystandards = ">=0.0.17,<1.0.0"
+pystandards = ">=0.0.18,<1.0.0"
 python-dotenv = ">=0.0.1,<9999.0.0"
 
 [[package]]
@@ -287,14 +287,14 @@ test = ["psleak", "pytest", "pytest-instafail", "pytest-xdist", "pywin32 ; os_na
 
 [[package]]
 name = "pystandards"
-version = "0.0.17"
+version = "0.0.18"
 description = "Standards but in Python"
 optional = false
 python-versions = "<3.14,>=3.8"
 groups = ["main"]
 files = [
-    {file = "pystandards-0.0.17-py3-none-any.whl", hash = "sha256:3a51c9d671bf85ef899fa61451b5939588fd8468cb9c1841134fc4792cb59b51"},
-    {file = "pystandards-0.0.17.tar.gz", hash = "sha256:68d0ee1a5bb4eb45250fba442f008c74277a76ecd736a7dc8fe56cd8b920ac15"},
+    {file = "pystandards-0.0.18-py3-none-any.whl", hash = "sha256:f85d2100596fa516190e34cfc8164ea8a4c38226e41a4f34c06f00dc2559e355"},
+    {file = "pystandards-0.0.18.tar.gz", hash = "sha256:d76438015d2db0d41cf275c097aa7e2ac29fa04adea4d9ec24acb8d14945aa72"},
 ]
 
 [package.dependencies]
@@ -460,4 +460,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.8,<3.14"
-content-hash = "c7bed33de2c5746afa538e2f73bc5b9e4d236630aed9d103e2c81879d0eb1618"
+content-hash = "e7ba639696ca9068234cab98bcb64749c086330ad5835aab936ac651ac936487"

@@ -1,6 +1,6 @@
 from file_downloader_easy.utils import _ensure_parent_directory
 from httpx_easy.utils import async_response_to_file
-from httpx_easy.client import HttpClient
+from httpx_easy.client import AsyncHttpClient
 from file_easy.dataclasses.file_resource_factory import FileResourceFactory
 from file_easy import FileResource
 from contextlib import contextmanager
@@ -27,13 +27,13 @@ class FileDownloader:
         self,
         do_follow_redirects: bool = False
     ):
-        self.client: HttpClient = HttpClient(
+        self.client: AsyncHttpClient = AsyncHttpClient(
             do_follow_redirects = do_follow_redirects
         )
         """
-        The `HttpClient` instance that will navigate
-        through the internet to download the files we
-        need.
+        The `AsyncHttpClient` instance that will
+        navigate through the internet to download
+        the files we need.
         """
 
 
